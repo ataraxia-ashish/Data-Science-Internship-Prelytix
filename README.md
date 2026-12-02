@@ -161,8 +161,7 @@ The dates below are the same as the dates in my internship logbook.
 - Comparing `dropna`, `fillna` with 0, `fillna` with the mean and `interpolate`
 - Titanic data cleaning exercise: filling missing values, adding new columns, filtering and exporting `titanic_clean.csv`
 **Reference material:** Pandas Day 3 Lecture Notes and Practical Tasks, section 5 and Challenge 7.2
- 
----
+
 ---
 
 ### Day 7: Matplotlib Basics — Histograms & Pandas (26/11/2026)
