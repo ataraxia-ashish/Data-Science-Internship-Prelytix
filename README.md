@@ -26,6 +26,11 @@ The dates below are the same as the dates in my internship logbook.
 | 4 | 23/11/2026 | Basics of Pandas: Series, DataFrames, loading data | `day-4-pandas-dataframes` |
 | 5 | 24/11/2026 | Advanced Pandas: selecting, filtering and cleaning data | `day-5-pandas-filtering` |
 | 6 | 25/11/2026 | Pandas: Titanic dataset, handling missing values and data cleaning | `day-6-pandas-data-cleaning` |
+| 7 | 26/11/2026 | Matplotlib basics: creating histogram chart & working with pandas | `day-07-matplotlib-histograms` |
+| 8 | 27/11/2026 | Matplotlib: scatter chart, customizing marker size, color & transparency | `day-08-matplotlib-scatter-custom` |
+| 9 | 28/11/2026 | Matplotlib: bar chart, pie chart, subplots & saving files/charts | `day-09-matplotlib-bar-pie-subplots` |
+| 10 | 30/11/2026 | Seaborn basics: scatterplot with hue, size & style, KDE plot & its tasks | `day-10-seaborn-basics` |
+| 11 | 01/12/2026 | Seaborn: barplot, countplot, boxplot, heatmap, pairplot, themes, palettes & tasks | `day-11-seaborn-plots-themes` |
  
 ## Day-wise Details
  
@@ -158,18 +163,100 @@ The dates below are the same as the dates in my internship logbook.
 **Reference material:** Pandas Day 3 Lecture Notes and Practical Tasks, section 5 and Challenge 7.2
  
 ---
+---
+
+### Day 7: Matplotlib Basics — Histograms & Pandas (26/11/2026)
+
+**Folder:** `day-07-matplotlib-histograms`
+
+**Topics covered**
+- Introduction to Matplotlib and basic plots
+- Creating histogram charts with `plt.hist()` (`bins`, `color`, `edgecolor`)
+- Working with Pandas Series and DataFrames for histogram plotting
+**Tasks practiced**
+- Generating random ages and plotting a histogram with custom bins and edge color
+- Plotting a histogram directly from Pandas data
+**Reference material:** Matplotlib Day 5 Lecture Notes and Practical Tasks, section 2 (Prelytix training material)
+
+---
+
+### Day 8: Matplotlib — Scatter Chart & Marker Customization (27/11/2026)
+
+**Folder:** `day-08-matplotlib-scatter-custom`
+
+**Topics covered**
+- Line plots and scatter plots with `plt.plot()` and `plt.scatter()`
+- Customizing marker size (`s`), marker style (`marker`), color (`c`/`color`), and transparency (`alpha`)
+- Adding legends, titles, and axis labels
+**Tasks practiced**
+- Plotting squares of numbers from 1 to 10 (dashed green line)
+- Plotting two lines (`y=x^2` and `y=x^3`) on the same graph with a legend
+- Creating a height vs. weight scatter plot with custom color and triangle markers
+**Reference material:** Matplotlib Day 5 Lecture Notes and Practical Tasks, section 1 (Prelytix training material)
+
+---
+
+### Day 9: Matplotlib — Bar, Pie, Subplots & Saving Charts (28/11/2026)
+
+**Folder:** `day-09-matplotlib-bar-pie-subplots`
+
+**Topics covered**
+- Bar charts (`plt.bar`, `plt.barh`) and pie charts (`plt.pie`, `autopct`, `explode`)
+- Customizing titles, labels, axis limits (`xlim`, `ylim`), ticks (`xticks`), and grids
+- Creating subplot grids with `plt.subplots()` and saving figures with `plt.savefig()`
+**Tasks practiced**
+- Horizontal bar chart for population across 5 countries
+- Daily time allocation pie chart with the study slice exploded
+- Customizing a line plot with limits and grid, plus a 2x2 subplot grid saved as a JPG image
+**Reference material:** Matplotlib Day 5 Lecture Notes and Practical Tasks, sections 2 and 3 (Prelytix training material)
+
+---
+
+### Day 10: Seaborn Basics — Scatterplot & KDE Plot (30/11/2026)
+
+**Folder:** `day-10-seaborn-basics`
+
+**Topics covered**
+- Loading sample datasets with Seaborn (`tips`)
+- Scatterplots with `hue`, `size`, and `style`
+- Kernel Density Estimate (`kdeplot`) and distribution comparisons
+**Tasks practiced**
+- Scatterplot of `total_bill` vs. `tip` grouped by category and size
+- KDE plot comparing distributions across groups
+**Reference material:** Prelytix Seaborn training material (Day 10)
+
+---
+
+### Day 11: Seaborn — Categorical Plots, Heatmap, Pairplot, Themes & Palettes (01/12/2026)
+
+**Folder:** `day-11-seaborn-plots-themes`
+
+**Topics covered**
+- Categorical plots: `barplot` and `countplot`
+- Distribution and multivariate plots: `boxplot`, `heatmap`, and `pairplot`
+- Styling with `sns.set_theme()` and `sns.set_palette()`
+**Tasks practiced**
+- Applying themes and palettes to barplots and countplots
+- Creating boxplots, correlation heatmaps, and pairplots on numeric features
+**Reference material:** Prelytix Seaborn training material (Day 11)
+
+---
  
 ## Project Structure
  
-```
-Internship/
+```Internship/
 ├── README.md
-├── day-1-numpy-basics/
-├── day-2-numpy-operations/
-├── day-3-numpy-advanced/
-├── day-4-pandas-dataframes/
-├── day-5-pandas-filtering/
-└── day-6-pandas-data-cleaning/
+├── day-01-numpy-basics/
+├── day-02-numpy-operations/
+├── day-03-numpy-advanced/
+├── day-04-pandas-dataframes/
+├── day-05-pandas-filtering/
+├── day-06-pandas-data-cleaning/
+├── day-07-matplotlib-histograms/
+├── day-08-matplotlib-scatter-custom/
+├── day-09-matplotlib-bar-pie-subplots/
+├── day-10-seaborn-basics/
+└── day-11-seaborn-plots-themes/
 ```
  
 ## Progress
