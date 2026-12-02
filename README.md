@@ -260,7 +260,7 @@ The dates below are the same as the dates in my internship logbook.
  
 ## Progress
  
-This README covers the work from Day 1 to Day 6. Entries for the remaining days will be added as the internship continues.
+This README covers the work from Day 1 to Day 11. Entries for the remaining days will be added as the internship continues.
  
 ## Acknowledgement
  
