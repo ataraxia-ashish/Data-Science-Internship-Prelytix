@@ -31,6 +31,7 @@ The dates below are the same as the dates in my internship logbook.
 | 9 | 28/11/2026 | Matplotlib: bar chart, pie chart, subplots & saving files/charts | `day-09-matplotlib-bar-pie-subplots` |
 | 10 | 30/11/2026 | Seaborn basics: scatterplot with hue, size & style, KDE plot & its tasks | `day-10-seaborn-basics` |
 | 11 | 01/12/2026 | Seaborn: barplot, countplot, boxplot, heatmap, pairplot, themes, palettes & tasks | `day-11-seaborn-plots-themes` |
+| 12 | 02/12/2026 | Comprehensive EDA challenge: diamonds dataset analysis using Matplotlib and Seaborn | `day-12-diamonds-eda` |
  
 ## Day-wise Details
  
@@ -51,8 +52,7 @@ The dates below are the same as the dates in my internship logbook.
 - Creating arrays using different functions
 - Printing and comparing array attributes
 - Writing a function that prints all attributes of a given array
-**Reference material:** NumPy Day 1 Lecture Notes and Practical Tasks, sections 1 to 3 (Prelytix training material)
- 
+  
 ---
  
 ### Day 2: Basic NumPy Operations (19/11/2026)
@@ -74,9 +74,7 @@ The dates below are the same as the dates in my internship logbook.
 - Replacing values using boolean masks
 - Classifying scores using `np.where` and `np.select`
 - Reshaping, stacking and splitting arrays
-**Reference material:**
-- NumPy Day 1 Lecture Notes and Practical Tasks, sections 4 and 6
-- Practice Tasks: NumPy Day 2, sections 1 and 2
+  
 ---
  
 ### Day 3: Advanced NumPy (20/11/2026)
@@ -97,9 +95,7 @@ The dates below are the same as the dates in my internship logbook.
 - Finding sums, maximums and means along different axes
 - Creating a multiplication table using broadcasting without loops
 - Solving a system of linear equations and verifying the answer with `np.allclose`
-**Reference material:**
-- NumPy Day 1 Lecture Notes and Practical Tasks, section 5
-- Practice Tasks: NumPy Day 2, sections 3 and 4
+  
 ---
  
 ### Day 4: Basics of Pandas (23/11/2026)
@@ -119,7 +115,6 @@ The dates below are the same as the dates in my internship logbook.
 - Filtering a Series using the mean
 - Creating a student DataFrame and adding a Total column
 - Writing a function `df_summary` that prints the main details of any DataFrame
-**Reference material:** Pandas Day 3 Lecture Notes and Practical Tasks, sections 1 to 3 (Prelytix training material)
  
 ---
  
@@ -140,7 +135,6 @@ The dates below are the same as the dates in my internship logbook.
 - Filtering passengers by class, gender and survival
 - Adding the columns FamilySize, IsAlone and AgeGroup
 - Renaming columns and converting the data type of a column
-**Reference material:** Pandas Day 3 Lecture Notes and Practical Tasks, sections 4 and 6
  
 ---
  
@@ -160,7 +154,6 @@ The dates below are the same as the dates in my internship logbook.
 - Dropping columns with more than 50 percent missing values
 - Comparing `dropna`, `fillna` with 0, `fillna` with the mean and `interpolate`
 - Titanic data cleaning exercise: filling missing values, adding new columns, filtering and exporting `titanic_clean.csv`
-**Reference material:** Pandas Day 3 Lecture Notes and Practical Tasks, section 5 and Challenge 7.2
 
 ---
 
@@ -175,7 +168,6 @@ The dates below are the same as the dates in my internship logbook.
 **Tasks practiced**
 - Generating random ages and plotting a histogram with custom bins and edge color
 - Plotting a histogram directly from Pandas data
-**Reference material:** Matplotlib Day 5 Lecture Notes and Practical Tasks, section 2 (Prelytix training material)
 
 ---
 
@@ -191,7 +183,6 @@ The dates below are the same as the dates in my internship logbook.
 - Plotting squares of numbers from 1 to 10 (dashed green line)
 - Plotting two lines (`y=x^2` and `y=x^3`) on the same graph with a legend
 - Creating a height vs. weight scatter plot with custom color and triangle markers
-**Reference material:** Matplotlib Day 5 Lecture Notes and Practical Tasks, section 1 (Prelytix training material)
 
 ---
 
@@ -207,7 +198,6 @@ The dates below are the same as the dates in my internship logbook.
 - Horizontal bar chart for population across 5 countries
 - Daily time allocation pie chart with the study slice exploded
 - Customizing a line plot with limits and grid, plus a 2x2 subplot grid saved as a JPG image
-**Reference material:** Matplotlib Day 5 Lecture Notes and Practical Tasks, sections 2 and 3 (Prelytix training material)
 
 ---
 
@@ -222,7 +212,6 @@ The dates below are the same as the dates in my internship logbook.
 **Tasks practiced**
 - Scatterplot of `total_bill` vs. `tip` grouped by category and size
 - KDE plot comparing distributions across groups
-**Reference material:** Prelytix Seaborn training material (Day 10)
 
 ---
 
@@ -237,10 +226,28 @@ The dates below are the same as the dates in my internship logbook.
 **Tasks practiced**
 - Applying themes and palettes to barplots and countplots
 - Creating boxplots, correlation heatmaps, and pairplots on numeric features
-**Reference material:** Prelytix Seaborn training material (Day 11)
 
 ---
- 
+### Day 12: Comprehensive EDA Challenge — Diamonds Dataset (02/12/2026)
+
+**Folder:** `day-12-diamonds-eda`
+
+**Topics covered**
+- Combining Matplotlib and Seaborn for exploratory data analysis (EDA)
+- Categorical countplots and boxplots across ordered categories
+- Scatterplots with `hue` grouping and correlation heatmaps on numeric features
+- Exporting high-resolution analysis plots with `plt.savefig()`
+
+**Tasks practiced**
+- Creating a countplot of diamond `cut` types
+- Comparing `price` across `color` grades using a boxplot
+- Plotting `carat` vs. `price` colored by `clarity`
+- Plotting a numeric correlation heatmap and saving the main chart as `diamonds_analysis.png`
+
+
+---
+
+
 ## Project Structure
  
 ```Internship/
@@ -255,7 +262,9 @@ The dates below are the same as the dates in my internship logbook.
 ├── day-08-matplotlib-scatter-custom/
 ├── day-09-matplotlib-bar-pie-subplots/
 ├── day-10-seaborn-basics/
-└── day-11-seaborn-plots-themes/
+├── day-11-seaborn-plots-themes/
+└── day-12-diamonds-eda/
+
 ```
  
 ## Progress
