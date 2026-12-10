@@ -10,7 +10,7 @@ This repository contains my daily work and practice code from my internship at *
 | Class | TYBCA |
 | Organization | Prelytix Private Limited, Anand |
 | Internship Guide | Mayank Rajput |
-| Internship Duration | 18/11/2026 to 22/12/2026 ( 21 Days ) |
+| Internship Duration | 18/11/2026 to 12/12/2026 ( 21 Days ) |
 | Libraries Used | Numpy , Pandas , Seaborn , Matplotlib |
 | Tools Used | VS Code, Kaggle , Google Colab |
  
