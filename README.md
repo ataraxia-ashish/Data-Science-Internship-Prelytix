@@ -32,7 +32,14 @@ The dates below are the same as the dates in my internship logbook.
 | 10 | 30/11/2026 | Seaborn basics: scatterplot with hue, size & style, KDE plot & its tasks | `day-10-seaborn-basics` |
 | 11 | 01/12/2026 | Seaborn: barplot, countplot, boxplot, heatmap, pairplot, themes, palettes & tasks | `day-11-seaborn-plots-themes` |
 | 12 | 02/12/2026 | Comprehensive EDA challenge: diamonds dataset analysis using Matplotlib and Seaborn | `day-12-diamonds-eda` |
- 
+| 13 | 03/12/2026 | ML workflow: train-test split and basics of regression | `day-13-ml-workflow-&-regression` |
+| 14 | 04/12/2026 | Classification algorithms and evaluation metrics | `day-14-classification-algorithms` |
+| 15 | 05/12/2026 | Model selection, overfitting and underfitting, clustering basics | `day-15-model-selection-and-clustering` |
+| 16 | 07/12/2026 | Project: problem statement, dataset selection and understanding | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
+| 17 | 08/12/2026 | Project: data cleaning, EDA and feature engineering | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
+| 18 | 09/12/2026 | Project: baseline model building | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
+| 19 | 10/12/2026 | Project: feature tweaks, model comparison and tuning | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
+
 ## Day-wise Details
  
 ### Day 1: Basics of NumPy (18/11/2026)
@@ -244,8 +251,116 @@ The dates below are the same as the dates in my internship logbook.
 - Plotting `carat` vs. `price` colored by `clarity`
 - Plotting a numeric correlation heatmap and saving the main chart as `diamonds_analysis.png`
 
+---
+### Day 13: ML Workflow and Regression Basics (03/12/2026)
+
+**Folder:** `day-13-ml-workflow-&-regression`
+
+**Topics covered**
+- Steps of a basic ML workflow: load and prepare data, split, train, predict, evaluate
+- Preparing data: `dropna` and converting `sex` to numbers (0 and 1)
+- Splitting data into 80% train and 20% test with `train_test_split` and `random_state`
+- Regression with `LinearRegression` and `DecisionTreeRegressor` (`max_depth=3`)
+- Evaluating regression with MAE and R2 score
+
+**Tasks practiced**
+- Predicting Titanic passenger `fare` from `pclass`, `sex` and `age` using Linear Regression (`linear-regression.py`)
+- Doing the same with a Decision Tree Regressor and comparing MAE and R2 (`Decision-Tree-Regressor.py`)
 
 ---
+
+### Day 14: Classification Algorithms and Evaluation Metrics (04/12/2026)
+
+**Folder:** `day-14-classification-algorithms`
+
+**Topics covered**
+- Classification with `LogisticRegression` and `DecisionTreeClassifier`
+- Limiting tree size with `max_depth` to keep the tree readable
+- Evaluating classification with accuracy score and confusion matrix
+
+**Tasks practiced**
+- Predicting Titanic `survived` from `pclass`, `sex`, `age` and `fare` using Logistic Regression (`logistic-regression.py`)
+- Doing the same with a Decision Tree Classifier and comparing accuracy and confusion matrix (`Decision-Tree-Classifier.py`)
+
+---
+
+### Day 15: Model Selection, Overfitting and Clustering Basics (05/12/2026)
+
+**Folder:** `day-15-model-selection-and-clustering`
+
+**Topics covered**
+- Overfitting and underfitting, and how `max_depth` changes train and test accuracy
+- Model selection by comparing models with 5-fold cross-validation (`cross_val_score`)
+- Unsupervised learning: K-Means clustering
+- Scaling features with `StandardScaler` before clustering
+- Reading cluster sizes and average values per cluster with `groupby`
+
+**Tasks practiced**
+- Training decision trees with `max_depth` 1, 3 and `None` and comparing train vs test accuracy (`overfitting-underfitting.py`)
+- Comparing Logistic Regression and Decision Tree using cross-validation and test accuracy (`model-selection.py`)
+- Grouping Titanic passengers into 3 clusters using `pclass`, `age` and `fare` (`clustering-basics.py`)
+
+---
+
+### Day 16 to Day 19: Final Project (07/12/2026 to 10/12/2026)
+
+**Work kept in project repository:** [satellite-monitoring-and-classification](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification)
+
+**Day 16 (07/12/2026): Problem statement, dataset selection and understanding**
+- Problem: classify Earth-orbit objects as active satellites or debris
+- Dataset: CelesTrak GP and SATCAT catalogues, 19,610 objects (16,929 active, 2,681 debris)
+
+**Day 17 (08/12/2026): Data cleaning, EDA and feature engineering**
+- Merged GP and SATCAT data, computed orbit geometry and labelled active vs debris
+- EDA of class balance and feature distributions, plus debris density by latitude and altitude
+- Added features: mean altitude, altitude spread and log of drag term
+
+**Day 18 (09/12/2026): Baseline model building**
+- Stratified 80/20 split
+- `DummyClassifier` as baseline, then first runs of Logistic Regression, Random Forest and HistGradientBoosting
+
+**Day 19 (10/12/2026): Feature tweaks, model comparison and tuning**
+- Compared the three models using F1 score for the debris class
+- Leave-one-breakup-out check: train on two breakup events, test on the third
+- Removed `INCLINATION` from the model features
+
+---
+## Final Project: Satellite Monitoring and Classification
+
+A project to classify Earth-orbit objects as active satellites or debris-like objects, with a web app to view and test it. **The project is still in progress, so this is a demo version.** Full code will be in its own repository: [satellite-monitoring-and-classification](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification).
+
+**What it does**
+- Model: reads orbit numbers (altitude, eccentricity, mean motion, drag terms) and shows how much an orbit looks like debris from known breakup events
+- Web app: 3D tracker with Earth, Moon and Solar System views, orbit filters (LEO, MEO, GEO, HEO) and CSV upload. Objects can be coloured by debris-likeness
+- A Python backend runs the saved model on the uploaded CSV
+- Web stack: React, Vite, Tailwind CSS, TypeScript, Express
+
+**Demo CSV columns:** `OBJECT_NAME`, `NORAD_CAT_ID`, `ALT_KM`, `INCLINATION`, `RA_OF_ASC_NODE`, `ECCENTRICITY`, `MEAN_MOTION`, `TYPE`
+
+**Data**
+- CelesTrak snapshot taken on 07/12/2026: 19,610 objects, 86.33% active and 13.67% debris
+- Debris label comes from breakup events: Fengyun-1C (1,991 objects), Cosmos-2251 (581), Iridium-33 (107) and Cosmos-1408 (2)
+
+**Main findings**
+- Debris density is highest at high latitudes, up to 4.2 times the uniform level near 82.5°N
+- 33.2% of debris is above 60° latitude, against 11.8% of active satellites
+- 66.8% of debris has perigee in 600-800 km, while 71.4% of active satellites are at 400-600 km
+
+**Model and honest score**
+- Final model: HistGradientBoosting using 9 orbit features. `INCLINATION` is not a model input, it is only used to draw orbits
+- Inclination was removed because the model memorised breakup fingerprints (leave-one-breakup-out F1 dropped to 0.27 with it)
+- Random 5-fold F1 for debris is 0.97, but this is inflated because pieces from the same breakup appear in both train and test
+- Honest score (leave-one-breakup-out) is **F1 = 0.82**. This was measured on catalogue data with all 9 features
+
+**Limits**
+- Debris class is only 4 breakup events. Rocket bodies, paint flecks and mission debris are not in the training data
+- The model learns "orbit unlike active satellites", not "is debris". New debris in active-like orbits will be missed
+- Result means "debris-like orbit", not confirmed debris
+- Only valid for LEO (99.7% of debris in the data is LEO). Do not use for HEO or GEO
+- Snapshot data only, no change over time. Reentry, collision risk and Kessler simulation are out of scope
+- Cosmos-1408 (2 rows) is too small to trust
+- Not an operational tool. Real catalogues use tracking and origin records
+- Demo version: remaining project work is pending
 
 
 ## Project Structure
@@ -263,13 +378,16 @@ The dates below are the same as the dates in my internship logbook.
 ├── day-09-matplotlib-bar-pie-subplots/
 ├── day-10-seaborn-basics/
 ├── day-11-seaborn-plots-themes/
-└── day-12-diamonds-eda/
+├── day-12-diamonds-eda/
+├── day-13-ml-workflow-&-regression/
+├── day-14-classification-algorithms/
+└── day-15-model-selection-and-clustering/
 
 ```
  
 ## Progress
- 
-This README covers the work from Day 1 to Day 11. Entries for the remaining days will be added as the internship continues.
+
+This README covers the work from Day 1 to Day 19. Entries for Day 20 and Day 21 will be added as the internship finishes.
  
 ## Acknowledgement
  
