@@ -1,6 +1,6 @@
 # Data Science Internship at Prelytix Private Limited
  
-This repository contains my daily work and practice code from my internship at **Prelytix Private Limited**, Anand. The internship covers Python libraries used in data science: NumPy, Pandas and Matplotlib. Each day has its own folder with the code I wrote while studying the topic and solving the practice tasks.
+This repository contains my daily work and practice code from my internship at **Prelytix Private Limited**, Anand. The internship covers Python libraries used in data science (NumPy, Pandas, Matplotlib and Seaborn), machine learning basics and a final project. Each day has its own folder with the code I wrote while studying the topic and solving the practice tasks.
  
 ## Internship Details
  
@@ -11,7 +11,7 @@ This repository contains my daily work and practice code from my internship at *
 | Organization | Prelytix Private Limited, Anand |
 | Internship Guide | Mayank Rajput |
 | Internship Duration | 18/11/2026 to 12/12/2026 ( 21 Days ) |
-| Libraries Used | Numpy , Pandas , Seaborn , Matplotlib |
+| Libraries Used | NumPy, Pandas, Matplotlib, Seaborn, scikit-learn |
 | Tools Used | VS Code, Kaggle , Google Colab |
  
 ## Daily Summary
