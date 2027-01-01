@@ -35,10 +35,12 @@ The dates below are the same as the dates in my internship logbook.
 | 13 | 03/12/2026 | ML workflow: train-test split and basics of regression | `day-13-ml-workflow-&-regression` |
 | 14 | 04/12/2026 | Classification algorithms and evaluation metrics | `day-14-classification-algorithms` |
 | 15 | 05/12/2026 | Model selection, overfitting and underfitting, clustering basics | `day-15-model-selection-and-clustering` |
-| 16 | 07/12/2026 | Project: problem statement, dataset selection and understanding | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
-| 17 | 08/12/2026 | Project: data cleaning, EDA and feature engineering | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
-| 18 | 09/12/2026 | Project: baseline model building | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
-| 19 | 10/12/2026 | Project: feature tweaks, model comparison and tuning | [Project repository](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification) |
+| 16 | 07/12/2026 | Project: problem statement, dataset selection and understanding | [Project repository](https://github.com/ataraxia-ashish/satellite-classification) |
+| 17 | 08/12/2026 | Project: data cleaning, EDA and feature engineering | [Project repository](https://github.com/ataraxia-ashish/satellite-classification)|
+| 18 | 09/12/2026 | Project: baseline model building | [Project repository](https://github.com/ataraxia-ashish/satellite-classification) |
+| 19 | 10/12/2026 | Project: feature tweaks, model comparison and tuning | [Project repository](https://github.com/ataraxia-ashish/satellite-classification) |
+| 20 | 11/12/2026 | Project: error analysis, model saving and code clean-up | [Project repository](https://github.com/ataraxia-ashish/satellite-classification) |
+| 21 | 12/12/2026 | Project presentation: final demo, viva Q&A and wrap-up | [Project repository](https://github.com/ataraxia-ashish/satellite-classification) |
 
 ## Day-wise Details
  
@@ -302,7 +304,7 @@ The dates below are the same as the dates in my internship logbook.
 
 ---
 
-### Day 16 to Day 19: Final Project (07/12/2026 to 10/12/2026)
+### Day 16 to Day 21: Final Project (07/12/2026 to 12/12/2026)
 
 **Work kept in project repository:** [satellite-monitoring-and-classification](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification)
 
@@ -324,18 +326,33 @@ The dates below are the same as the dates in my internship logbook.
 - Leave-one-breakup-out check: train on two breakup events, test on the third
 - Removed `INCLINATION` from the model features
 
+**Day 20 (11/12/2026): Error analysis, model saving and code clean-up**
+- Analysed model errors
+- Saved the trained model
+- Cleaned up the code
+
+**Day 21 (12/12/2026): Project presentation**
+- Final demo, viva Q&A and wrap-up
 ---
+
 ## Final Project: Satellite Monitoring and Classification
 
-A project to classify Earth-orbit objects as active satellites or debris-like objects, with a web app to view and test it. **The project is still in progress, so this is a demo version.** Full code will be in its own repository: [satellite-monitoring-and-classification](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification).
+A project to classify Earth-orbit objects as active-like or debris-like from their orbit data, with a web app to view and test it.
+
+**Live demo:** https://satellite-classification-gpss.onrender.com
+
+**Code:** [satellite-classification](https://github.com/ataraxia-ashish/satellite-classification)
 
 **What it does**
 - Model: reads orbit numbers (altitude, eccentricity, mean motion, drag terms) and shows how much an orbit looks like debris from known breakup events
-- Web app: 3D tracker with Earth, Moon and Solar System views, orbit filters (LEO, MEO, GEO, HEO) and CSV upload. Objects can be coloured by debris-likeness
-- A Python backend runs the saved model on the uploaded CSV
-- Web stack: React, Vite, Tailwind CSS, TypeScript, Express
+- Web app: 3D Earth tracker with day/night, orbit zone layers, CSV upload, manual satellite entry, search, data table and Debris/Active/Unclassified filters
+- A FastAPI backend runs the saved model on the uploaded data
+- Web stack: React, Vite, Tailwind CSS, FastAPI
 
-**Demo CSV columns:** `OBJECT_NAME`, `NORAD_CAT_ID`, `ALT_KM`, `INCLINATION`, `RA_OF_ASC_NODE`, `ECCENTRICITY`, `MEAN_MOTION`, `TYPE`
+**CSV columns**
+- Classification: `NORAD_CAT_ID`, `MEAN_MOTION`, `ECCENTRICITY`, `BSTAR`, `MEAN_MOTION_DOT`
+- Orbit drawing: `INCLINATION`, `RA_OF_ASC_NODE`, `ARG_OF_PERICENTER`, `MEAN_ANOMALY`, `EPOCH`
+- Optional: `OBJECT_NAME`
 
 **Data**
 - CelesTrak snapshot taken on 07/12/2026: 19,610 objects, 86.33% active and 13.67% debris
@@ -360,7 +377,6 @@ A project to classify Earth-orbit objects as active satellites or debris-like ob
 - Snapshot data only, no change over time. Reentry, collision risk and Kessler simulation are out of scope
 - Cosmos-1408 (2 rows) is too small to trust
 - Not an operational tool. Real catalogues use tracking and origin records
-- Demo version: remaining project work is pending
 
 
 ## Project Structure
@@ -387,7 +403,7 @@ A project to classify Earth-orbit objects as active satellites or debris-like ob
  
 ## Progress
 
-This README covers the work from Day 1 to Day 19. Entries for Day 20 and Day 21 will be added as the internship finishes.
+This README covers the full internship, Day 1 to Day 21.
  
 ## Acknowledgement
  
